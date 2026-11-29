@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Logo de UNADECA</title>
+  <circle cx="256" cy="256" r="248" fill="#0b315f"/>
+  <circle cx="256" cy="256" r="241" fill="none" stroke="#d8bd67" stroke-width="8"/>
+  <circle cx="256" cy="256" r="227" fill="none" stroke="#f8f5eb" stroke-width="5"/>
+  <path d="M256 115l47 18v55c0 37-20 63-47 80-27-17-47-43-47-80v-55z" fill="none" stroke="#d8bd67" stroke-width="6"/>
+  <path d="M256 132l29 12v42c0 22-11 40-29 54-18-14-29-32-29-54v-42z" fill="none" stroke="#f8f5eb" stroke-width="3"/>
+  <path d="M256 151c-13 19-14 35 0 55 14-20 13-36 0-55z" fill="#d8bd67"/>
+  <path d="M248 177l8-26 8 26-8 20z" fill="#f8f5eb"/>
+  <text x="256" y="325" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="67" letter-spacing="-2">UNADECA</text>
+  <text x="256" y="354" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" letter-spacing=".6">UNIVERSIDAD ADVENTISTA DE CENTRO AMÉRICA</text>
+</svg>

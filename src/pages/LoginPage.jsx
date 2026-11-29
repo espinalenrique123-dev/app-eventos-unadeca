@@ -90,7 +90,9 @@ export default function LoginPage({ onLogin }) {
         <PhoneStatusBar />
 
         <div className="login-header">
-          <div className="icon-circle">+</div>
+          <div className="icon-circle">
+            <img src="/unadeca-shield.svg" alt="Escudo de UNADECA" />
+          </div>
           <h2>UNADECA</h2>
           <p>App de Eventos y Actividades</p>
         </div>

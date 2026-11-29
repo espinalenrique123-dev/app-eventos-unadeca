@@ -7,6 +7,7 @@ export default function DashboardPage({ user, events, eventsLoading, eventsError
   const categories = ['Todos', 'Academico', 'Cultural', 'Deportivo'];
   const [search, setSearch] = useState('');
   const [activeCategory, setActiveCategory] = useState('Todos');
+  const [isFilterOpen, setIsFilterOpen] = useState(false);
 
   const accentByCategory = {
     Academico: 'academico',
@@ -46,7 +47,48 @@ export default function DashboardPage({ user, events, eventsLoading, eventsError
             onChange={(event) => setSearch(event.target.value)}
             placeholder="Buscar eventos..."
           />
-          <button type="button" className="filter-btn">filtro</button>
+          <div className="filter-control">
+            <button
+              type="button"
+              className="filter-btn"
+              aria-expanded={isFilterOpen}
+              aria-controls="event-category-filter"
+              onClick={() => setIsFilterOpen((open) => !open)}
+            >
+              Filtro
+            </button>
+            {isFilterOpen && (
+              <div className="filter-popover" id="event-category-filter">
+                <label htmlFor="event-category-select">Categoría</label>
+                <select
+                  id="event-category-select"
+                  value={activeCategory}
+                  onChange={(event) => {
+                    setActiveCategory(event.target.value);
+                    setIsFilterOpen(false);
+                  }}
+                >
+                  {categories.map((category) => (
+                    <option key={category} value={category}>
+                      {category}
+                    </option>
+                  ))}
+                </select>
+                {activeCategory !== 'Todos' && (
+                  <button
+                    type="button"
+                    className="filter-reset"
+                    onClick={() => {
+                      setActiveCategory('Todos');
+                      setIsFilterOpen(false);
+                    }}
+                  >
+                    Limpiar filtro
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
         </div>
 
         <div className="chip-row">

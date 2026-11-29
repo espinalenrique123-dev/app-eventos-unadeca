@@ -52,7 +52,9 @@ export default function ProfilePage({ user, onUpdateProfile }) {
         </header>
 
         <div className="profile-content">
-          <div className="profile-avatar" aria-hidden="true">E</div>
+          <div className="profile-avatar" aria-hidden="true">
+            <img src="/unadeca-logo.svg" alt="" />
+          </div>
           <h2 className="profile-name">Perfil de estudiante</h2>
           <p className="profile-subtitle">Completa tus datos de contacto</p>
 
