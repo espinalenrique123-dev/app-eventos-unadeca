@@ -45,7 +45,7 @@ export default function HomePage() {
               <>
                 <div className="login-header">
                   <div className="icon-circle">
-                    <img src="/unadeca-shield.svg" alt="Escudo de UNADECA" />
+                    <img src="/unadeca-logo-circular.png" alt="Logo de UNADECA" />
                   </div>
                   <h2>UNADECA</h2>
                   <p>App de Eventos y Actividades</p>

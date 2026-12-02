@@ -1,4 +1,4 @@
-const CACHE_NAME = 'unadeca-eventos-v1';
+const CACHE_NAME = 'unadeca-eventos-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
